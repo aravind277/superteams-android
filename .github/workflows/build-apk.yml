@@ -36,7 +36,7 @@ on:
         default: ''
         type: string
       url:
-        description: 'Website to load, e.g. https://example.com (empty = app.json / public folder)'
+        description: 'Website to load, e.g. https://trysuperteams.com/ (empty = app.json / public folder)'
         required: false
         default: ''
         type: string
