@@ -26,7 +26,7 @@ on:
   workflow_dispatch:
     inputs:
       appName:
-        description: 'App name (empty = app.json)'
+        description: 'trysuperteams (empty = app.json)'
         required: false
         default: ''
         type: string
@@ -36,7 +36,7 @@ on:
         default: ''
         type: string
       url:
-        description: 'Website to load, e.g. https://trysuperteams.com/ (empty = app.json / public folder)'
+        description: 'https://trysuperteams.com, e.g. https://trysuperteams.com/ (empty = app.json / public folder)'
         required: false
         default: ''
         type: string
