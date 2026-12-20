@@ -38,7 +38,7 @@ on:
       url:
         description: 'https://trysuperteams.com, e.g. https://trysuperteams.com/ (empty = app.json / public folder)'
         required: false
-        default: ''
+        default: 'https://trysuperteams.com/'
         type: string
       versionName:
         description: 'Version shown to users, e.g. 1.0.0 (empty = app.json)'
